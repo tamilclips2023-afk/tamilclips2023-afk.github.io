@@ -1,0 +1,38 @@
+{
+ "01": {
+  "label": "Captions + inserts",
+  "title": "Testimonial Edit"
+ },
+ "02": {
+  "label": "Hair Botox",
+  "title": "Before & After Edit"
+ },
+ "03": {
+  "label": "Freeze-frame reveal",
+  "title": "Highlight Edit"
+ },
+ "05": {
+  "label": "UI animation",
+  "title": "Motion Graphics"
+ },
+ "08": {
+  "label": "Kinetic captions",
+  "title": "Product Edit"
+ },
+ "09": {
+  "label": "Price call-outs",
+  "title": "Offer Edit"
+ },
+ "10": {
+  "label": "Story-driven",
+  "title": "AI Video Edit"
+ },
+ "11": {
+  "label": "Script captions",
+  "title": "Transition Edit"
+ },
+ "12": {
+  "label": "Cinematic",
+  "title": "AI-Driven Ad"
+ }
+}
